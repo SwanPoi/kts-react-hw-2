@@ -20,6 +20,7 @@ const Loader: React.FC<LoaderProps> = ({size, className}) => {
     const loaderClass = `${className ?? ''} pi-loader ${sizeClass}`;
     const loaderIconClass = `pi-loader-icon`;
     
+    
     return (
         <div className={loaderClass}>
             <i className={loaderIconClass}></i>
