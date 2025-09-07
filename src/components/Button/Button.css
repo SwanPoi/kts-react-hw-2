@@ -1,0 +1,43 @@
+.btn {
+    display: flex;
+    gap: var(--space-xxs);
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-s) var(--space-l);
+    color: var(--button-primary-text);
+    background-color: var(--button-primary-bg);
+    border: none;
+    border-radius: var(--border-radius);
+    min-height: 52px;
+
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 18px;
+    letter-spacing: 0%;
+
+}
+
+.btn .pi-loader-icon {
+    background-color: var(--button-primary-text);
+}
+
+.btn:not(.btn-loading):not(.btn-disabled):hover {
+    color: var(--button-primary-text-hover);
+    background-color: var(--button-primary-bg-hover);
+}
+
+.btn:not(.btn-loading):not(.btn-disabled):active {
+    color: var(--button-primary-text-active);
+    background-color: var(--button-primary-bg-active);
+}
+
+.btn.btn-disabled {
+    color: var(--button-primary-text-disabled);
+    background-color: var(--button-primary-bg-disabled);
+}
+
+.btn.btn-disabled .pi-loader-icon {
+    background-color: var(--button-primary-text-disabled);
+}

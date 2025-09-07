@@ -1,4 +1,5 @@
-import * as React from 'react'
+import * as React from 'react';
+import './Text.css';
 
 export type TextProps = {
     /** Дополнительный класс */
@@ -17,6 +18,21 @@ export type TextProps = {
     maxLines?: number;
 };
 
-const Text: React.FC<TextProps> = () => null
+const Text: React.FC<TextProps> = (props) => {
+    const Tag = props.tag ?? 'p';
+    const fullClassName = `${props.className ?? ''} ${props.view ?? 'p-16'} ${props.weight ?? 'normal'} ${props.color ?? ''} truncate`
+
+    return (
+        <Tag 
+            className={fullClassName}
+            style={{
+                WebkitLineClamp: props.maxLines ?? undefined,
+                WebkitBoxOrient: 'vertical',
+            }}
+        >
+            { props.children }
+        </Tag>
+    );
+}
 
 export default Text;

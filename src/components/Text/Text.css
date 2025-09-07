@@ -1,0 +1,67 @@
+.title {
+    font-size: 44px;
+    line-height: 48px;
+    letter-spacing: 0%;
+}
+
+.button {
+    font-size: 18px;
+    line-height: 18px;
+    letter-spacing: 0%;
+}
+
+.p-20 {
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.p-18 {
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: 0%;
+}
+
+.p-16 {
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+.p-14 {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0%;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.medium {
+    font-weight: 500;
+}
+
+.normal {
+    font-weight: 400;
+}
+
+.primary {
+    color: var(--text-primary);
+}
+
+.secondary {
+    color: var(--text-secondary);
+}
+
+.accent {
+    color: var(--text-accent);
+}
+
+.truncate {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: pre-line;
+    text-overflow: clip;
+}

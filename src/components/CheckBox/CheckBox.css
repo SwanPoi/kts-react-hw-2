@@ -1,0 +1,63 @@
+.checkbox {
+    width: 40px;
+    height: 40px;
+    background-color: var(--checkbox-bg);
+    border: 1px solid var(--checkbox-border);
+}
+
+/* .checkbox:hover {
+    background-color: var(--checkbox-bg-hover);
+    border-color: var(--checkbox-border-hover);
+} */
+
+/* .checkbox:disabled {
+    background-color: var(--checkbox-bg-disabled);
+    border-color: var(--checkbox-border-disabled);
+} */
+
+/* components/CheckBox/CheckBox.css */
+.checkbox-container {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden !important;
+}
+
+.checkbox-icon {
+  width: 40px;
+  height: 40px;
+  background-color: var(--checkbox-bg);
+  border: 1px solid var(--checkbox-border);
+  border-radius: var(--border-radius);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.checkbox-icon:hover:not(.checkbox-icon--disabled) {
+    color: var(--checkbox-check-hover);
+    background-color: var(--checkbox-bg-hover);
+    border-color: var(--checkbox-border-hover);
+}
+
+.checkbox-icon--checked {
+    color: var(--checkbox-check);
+    background-color: var(--checkbox-bg);
+    border: 1px solid var(--checkbox-border);
+}
+
+.checkbox-icon--disabled {
+    cursor: not-allowed;
+    color: var(--checkbox-check-disabled);
+    background-color: var(--checkbox-bg-disabled);
+    border-color: var(--checkbox-border-disabled);
+}

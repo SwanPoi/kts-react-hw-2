@@ -1,0 +1,45 @@
+.pi-loader-icon {
+    display: flex;
+    /* background-color: var(--brand); */
+    mask-image: url('./Loader.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    background-color: var(--brand);
+}
+
+.pi-loader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.l-size-loader {
+    width: 60px;
+    height: 60px;
+}
+
+.l-size-loader .pi-loader-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.m-size-loader {
+    width: 48px;
+    height: 48px;
+}
+
+.m-size-loader .pi-loader-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.s-size-loader {
+    width: 24px;
+    height: 24px;
+}
+
+.s-size-loader .pi-loader-icon {
+    width: 16px;
+    height: 16px;
+}

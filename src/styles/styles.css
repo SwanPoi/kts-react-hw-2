@@ -1,4 +1,5 @@
 @import './Roboto/fonts';
+@import '../components/variables.css';
 
 html, body {
   font-family: 'Roboto';

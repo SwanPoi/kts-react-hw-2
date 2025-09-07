@@ -1,0 +1,20 @@
+.pi-arrow-down {
+    display: flex;
+    mask-image: url('./ArrowDown.svg');
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: cover;
+    background-color: currentColor;
+}
+
+.primary-icon {
+    background-color: var(--text-primary);
+}
+
+.secondary-icon {
+    background-color: var(--text-secondary);
+}
+
+.accent-icon {
+    background-color: var(--text-accent);
+}

@@ -1,0 +1,21 @@
+.multi-dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xxs);
+}
+
+.multi-dropdown__options {
+    width: 350px;
+    border-radius: var(--border-radius);
+    background-color: var(--dropdown-options-bg);
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.25);
+}
+
+.multi-dropdown__option {
+    width: 100%;
+    padding: var(--space-s) var(--space-xs);
+}
+
+.dropdown-icon {
+    color: var(--text-secondary);
+}
